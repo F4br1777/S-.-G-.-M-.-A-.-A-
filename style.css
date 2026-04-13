@@ -1,0 +1,64 @@
+/* style.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ecf0f1; /* Gris claro como el fondo del panel */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    background-color: #ffffff;
+    width: 350px;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h2 {
+    color: #2c3e50; /* El mismo azul de la barra lateral */
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box; /* Asegura que el padding no ensanche el input */
+}
+
+input:focus {
+    outline: none;
+    border-color: #34495e; /* Azul más claro al hacer clic */
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2c3e50; /* Azul oscuro corporativo */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #34495e; /* Cambio suave al pasar el mouse */
+}
+
+#mensajeError {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+}

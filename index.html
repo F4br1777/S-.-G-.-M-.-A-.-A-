@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SISTEMA GESTION MANTENIMIENTO</title> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <form id="loginForm">
+            <h2>iniciar sesion</h2>
+            <input type="text" id="username" placeholder="Usuario" required><br><br>
+            <input type="password" id="password" placeholder="Contraseña" required><br><br>
+            <button type="submit">Iniciar Sesión</button>
+        </form>
+        
+        <div style="margin-top: 20px; border-top: 1px solid #eee; padding-top: 15px;">
+          <p style="font-size: 14px; color: #7f8c8d;">¿Sos cliente?</p>
+           <a href="cliente.html" style="color: #3498db; text-decoration: none; font-weight: bold;">CONSULTÁ TU EQUIPO AQUÍ</a>
+        </div>
+        <p id="mensajeError" style="color: red;"></p>  
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
